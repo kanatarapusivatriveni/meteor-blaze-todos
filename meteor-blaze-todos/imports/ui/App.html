@@ -1,0 +1,19 @@
+<template name="App">
+  <div class="container">
+    <h1>Todo App</h1>
+
+    <form class="task-form">
+      <input type="text" name="text" placeholder="Enter task" required>
+
+      <select name="category" required>
+        <option value="Work">Work</option>
+        <option value="Personal">Personal</option>
+        <option value="Urgent">Urgent</option>
+      </select>
+
+      <button type="submit">Add Task</button>
+    </form>
+
+    {{> taskList}}
+  </div>
+</template>

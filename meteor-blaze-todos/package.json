@@ -1,0 +1,10 @@
+{
+  "name": "meteor-blaze-todos",
+  "private": true,
+  "scripts": {
+    "start": "meteor run"
+  },
+  "dependencies": {
+    "sortablejs": "^1.15.6"
+  }
+}
